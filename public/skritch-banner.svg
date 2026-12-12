@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <pattern id="skritch-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E5E0" stroke-width="1" />
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="10" y="10" width="1180" height="300" rx="22" />
+    </clipPath>
+  </defs>
+
+  <!-- Subtle Offset Brand Accent Shadow (renders cleanly on both GitHub Light & Dark themes) -->
+  <rect x="16" y="16" width="1176" height="296" rx="22" fill="#FFE599" stroke="#1B1B1F" stroke-width="2" />
+
+  <!-- Matte Drafting Paper Base Card -->
+  <rect x="10" y="10" width="1180" height="300" rx="22" fill="#F7F7F5" />
+
+  <!-- Subtle Square Drafting Grid Clipped Inside Card -->
+  <g clip-path="url(#card-clip)">
+    <rect x="10" y="10" width="1180" height="300" fill="url(#skritch-grid)" />
+    <!-- Soft Warm Corner Glow -->
+    <circle cx="1055" cy="68" r="175" fill="#FFE599" fill-opacity="0.16" />
+    <circle cx="115" cy="275" r="130" fill="#FFE599" fill-opacity="0.12" />
+  </g>
+
+  <!-- Crisp Ink Outer Border -->
+  <rect x="10" y="10" width="1180" height="300" rx="22" fill="none" stroke="#1B1B1F" stroke-width="2.5" />
+
+  <!-- Corner Drafting Registration Marks -->
+  <path d="M 28 32 H 38 M 33 27 V 37" fill="none" stroke="#C4C0B5" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 1162 32 H 1172 M 1167 27 V 37" fill="none" stroke="#C4C0B5" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 28 288 H 38 M 33 283 V 293" fill="none" stroke="#C4C0B5" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 1162 288 H 1172 M 1167 283 V 293" fill="none" stroke="#C4C0B5" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- ==================== LEFT / CENTER BRAND HERO ==================== -->
+
+  <!-- Official Skritch Folded-Paper + Yellow "S" + Cursor Icon -->
+  <g transform="translate(52, 48) scale(1.72)">
+    <path
+      d="M15 11 H40 L52 23 V55 Q52 57 50 57 H15 Q13 57 13 55 V13 Q13 11 15 11 Z"
+      fill="#FFE599"
+    />
+    <path
+      d="M11 8 Q24 7.2 37 8 L49 20 Q49.7 36.5 48.8 52 Q48.7 53.5 47 53.5 Q29 54.2 11.5 53.5 Q10 53.4 10 51.8 Q9.5 30.5 10.2 9.5 Q10.3 8 11 8 Z"
+      fill="#FFFFFF"
+      stroke="#1B1B1F"
+      stroke-width="2.4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M37 8 Q37.3 14 37.2 18.6 Q37.2 20 38.6 20 Q43.8 19.9 49 20 Z"
+      fill="#FFE599"
+      stroke="#1B1B1F"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="16.5" cy="14" r="1.2" fill="#C4BFAF" />
+    <circle cx="22.5" cy="14" r="1.2" fill="#C4BFAF" />
+    <circle cx="28.5" cy="14" r="1.2" fill="#C4BFAF" />
+    <path
+      d="M31 21.5 C23.5 19.5 17 23 19.8 27.8 C22.4 32.2 31.2 32.2 29.5 38.4 C27.8 44 19.5 44.2 17 40.8"
+      fill="none"
+      stroke="#1B1B1F"
+      stroke-width="6.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M31 21.5 C23.5 19.5 17 23 19.8 27.8 C22.4 32.2 31.2 32.2 29.5 38.4 C27.8 44 19.5 44.2 17 40.8"
+      fill="none"
+      stroke="#FFE599"
+      stroke-width="2.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M16 48 Q23 47.4 30 48"
+      fill="none"
+      stroke="#D4D0C5"
+      stroke-width="2.2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M35.5 27.5 L38 24.2 M39.5 29.8 L43 28.4"
+      fill="none"
+      stroke="#E5A92E"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+    <path
+      d="M36.5 32.5 L36.5 50.5 L41.2 46.5 L44.6 54 L48 52.4 L44.6 45 L50.8 44.5 Z"
+      fill="#FFE599"
+      stroke="#1B1B1F"
+      stroke-width="2.3"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Bold Skritch Wordmark + Hand-Drawn Underline Swoosh -->
+  <text
+    x="184"
+    y="128"
+    fill="#1B1B1F"
+    font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="72"
+    font-weight="800"
+    letter-spacing="-2"
+  >Skritch</text>
+
+  <!-- Butter-Yellow Highlighter Swoosh + Ink Underline -->
+  <path
+    d="M 184 144 Q 295 135 428 142"
+    fill="none"
+    stroke="#FFE599"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 186 146 Q 305 138 426 144"
+    fill="none"
+    stroke="#1B1B1F"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 225 153 Q 318 149 398 152"
+    fill="none"
+    stroke="#E5A92E"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Crisp Subtitle -->
+  <text
+    x="62"
+    y="198"
+    fill="#2D2D35"
+    font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="22"
+    font-weight="600"
+    letter-spacing="-0.3"
+  >Hand-Drawn Non-DOM HTML5 Canvas Renderer for OpenUI Lang</text>
+
+  <!-- 3 Rounded Pill Badges -->
+  <!-- Pill 1: 0 DOM Elements (#FFE599 fill, #1B1B1F border & text) -->
+  <g transform="translate(62, 224)">
+    <rect x="0" y="0" width="164" height="38" rx="19" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.8" />
+    <circle cx="22" cy="19" r="4.5" fill="#1B1B1F" />
+    <text
+      x="34"
+      y="24"
+      fill="#1B1B1F"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif"
+      font-size="14"
+      font-weight="700"
+    >0 DOM Elements</text>
+  </g>
+
+  <!-- Pill 2: 100% HTML5 <canvas> + RoughJS (#FFFFFF fill, #1B1B1F border) -->
+  <g transform="translate(238, 224)">
+    <rect x="0" y="0" width="256" height="38" rx="19" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="1.8" />
+    <text
+      x="128"
+      y="24"
+      text-anchor="middle"
+      fill="#1B1B1F"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif"
+      font-size="14"
+      font-weight="700"
+    >100% HTML5 &lt;canvas&gt; + RoughJS</text>
+  </g>
+
+  <!-- Pill 3: Burn The Chat · Renderer Track (#1B1B1F fill, #FFE599 text) -->
+  <g transform="translate(506, 224)">
+    <rect x="0" y="0" width="248" height="38" rx="19" fill="#1B1B1F" stroke="#1B1B1F" stroke-width="1.8" />
+    <text
+      x="124"
+      y="24"
+      text-anchor="middle"
+      fill="#FFE599"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif"
+      font-size="14"
+      font-weight="700"
+    >Burn The Chat · Renderer Track</text>
+  </g>
+
+  <!-- ==================== RIGHT SIDE SKETCHED WIREFRAME CARD ==================== -->
+
+  <!-- Subtle Dotted Frame Tag Above Preview Card -->
+  <g transform="translate(804, 34)">
+    <text
+      x="2"
+      y="14"
+      fill="#D99B1C"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif"
+      font-size="12"
+      font-weight="700"
+    >Canvas Frame</text>
+    <rect x="88" y="0" width="76" height="19" rx="6" fill="#FFE599" stroke="#E5A92E" stroke-width="1.2" />
+    <text
+      x="126"
+      y="13"
+      text-anchor="middle"
+      fill="#1B1B1F"
+      font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif"
+      font-size="10.5"
+      font-weight="700"
+    >OpenUI Live</text>
+  </g>
+
+  <!-- Sketched Frame Outer Container with Warm Offset Shadow -->
+  <g transform="translate(800, 60)">
+    <!-- Soft Warm Offset Layer -->
+    <path
+      d="M 10 10 Q 175 7 340 10 Q 345 108 340 214 Q 175 218 10 214 Q 6 112 10 10 Z"
+      fill="#FFE599"
+      fill-opacity="0.45"
+    />
+    <!-- Main Hand-Drawn White Card -->
+    <path
+      d="M 4 4 Q 170 1.5 336 4 Q 340 105 335 208 Q 170 212 5 208 Q 1.5 106 4 4 Z"
+      fill="#FFFFFF"
+      stroke="#1B1B1F"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <!-- Gold Selection Handles on Corners -->
+    <rect x="-1" y="-1" width="9" height="9" rx="2" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.4" />
+    <rect x="332" y="-1" width="9" height="9" rx="2" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.4" />
+    <rect x="-1" y="204" width="9" height="9" rx="2" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.4" />
+    <rect x="332" y="204" width="9" height="9" rx="2" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.4" />
+
+    <!-- Card Header & Tiny Badge -->
+    <path d="M 20 26 Q 76 24.5 132 26" fill="none" stroke="#1B1B1F" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 20 38 Q 62 37.2 104 38" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" />
+    <rect x="248" y="17" width="72" height="22" rx="11" fill="#FFF4D2" stroke="#E5A92E" stroke-width="1.4" />
+    <text
+      x="284"
+      y="32"
+      text-anchor="middle"
+      fill="#1B1B1F"
+      font-family="'Segoe UI', -apple-system, sans-serif"
+      font-size="10.5"
+      font-weight="700"
+    >60 FPS</text>
+
+    <!-- Sketched Divider -->
+    <path d="M 18 52 Q 170 50.5 322 52" fill="none" stroke="#E5E5E0" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Left Column: Interactive Slider + Toggle + Primary Button -->
+    <g transform="translate(20, 66)">
+      <!-- Slider Label & Value -->
+      <text x="0" y="10" fill="#1B1B1F" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600">Focus Timer</text>
+      <text x="142" y="10" text-anchor="end" fill="#D99B1C" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="700">25 min</text>
+      <!-- Slider Track -->
+      <path d="M 0 24 Q 71 22.8 142 24" fill="none" stroke="#D4D4D8" stroke-width="6" stroke-linecap="round" />
+      <path d="M 0 24 Q 44 23.2 88 24" fill="none" stroke="#E5A92E" stroke-width="6" stroke-linecap="round" />
+      <!-- Slider Thumb -->
+      <circle cx="88" cy="24" r="8" fill="#FFE599" stroke="#1B1B1F" stroke-width="2" />
+
+      <!-- Toggle Row -->
+      <text x="0" y="60" fill="#1B1B1F" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600">Live Ink Sync</text>
+      <rect x="102" y="46" width="40" height="20" rx="10" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.8" />
+      <circle cx="131" cy="56" r="6.5" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="1.6" />
+
+      <!-- Primary Sketched CTA Button -->
+      <path
+        d="M 2 84 Q 72 82.2 140 84 Q 142 100 140 116 Q 72 118 2 116 Q 0 100 2 84 Z"
+        fill="#FFE599"
+        stroke="#1B1B1F"
+        stroke-width="1.9"
+        stroke-linejoin="round"
+      />
+      <text
+        x="71"
+        y="104"
+        text-anchor="middle"
+        fill="#1B1B1F"
+        font-family="'Segoe UI', -apple-system, sans-serif"
+        font-size="11.5"
+        font-weight="700"
+      >Log Session (+1)</text>
+    </g>
+
+    <!-- Right Column: Sketched Mini BarChart Card -->
+    <g transform="translate(182, 66)">
+      <path
+        d="M 2 2 Q 70 0.5 138 2 Q 140 60 138 118 Q 70 120 2 118 Q 0 60 2 2 Z"
+        fill="#FAF9F5"
+        stroke="#1B1B1F"
+        stroke-width="1.6"
+        stroke-linejoin="round"
+      />
+      <text x="12" y="19" fill="#52525B" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="700">Live BarChart</text>
+
+      <!-- Baseline -->
+      <path d="M 14 98 Q 70 97.2 126 98" fill="none" stroke="#1B1B1F" stroke-width="1.6" stroke-linecap="round" />
+
+      <!-- 4 Hand-Drawn Bars -->
+      <rect x="20" y="64" width="18" height="34" rx="3" fill="#FFE599" stroke="#1B1B1F" stroke-width="1.5" />
+      <rect x="46" y="44" width="18" height="54" rx="3" fill="#E5A92E" stroke="#1B1B1F" stroke-width="1.5" />
+      <rect x="72" y="54" width="18" height="44" rx="3" fill="#A5D8FF" stroke="#1B1B1F" stroke-width="1.5" />
+      <rect x="98" y="32" width="18" height="66" rx="3" fill="#B2F2BB" stroke="#1B1B1F" stroke-width="1.5" />
+
+      <!-- Tiny Hachure Hatch Lines on Tallest Bar -->
+      <path d="M 100 44 L 114 34 M 100 58 L 114 48 M 100 72 L 114 62 M 100 86 L 114 76" fill="none" stroke="#2F9E44" stroke-width="1.1" stroke-linecap="round" />
+
+      <!-- Mini Axis Labels -->
+      <text x="29" y="110" text-anchor="middle" fill="#71717A" font-family="'Segoe UI', sans-serif" font-size="8.5" font-weight="600">Q1</text>
+      <text x="55" y="110" text-anchor="middle" fill="#71717A" font-family="'Segoe UI', sans-serif" font-size="8.5" font-weight="600">Q2</text>
+      <text x="81" y="110" text-anchor="middle" fill="#71717A" font-family="'Segoe UI', sans-serif" font-size="8.5" font-weight="600">Q3</text>
+      <text x="107" y="110" text-anchor="middle" fill="#71717A" font-family="'Segoe UI', sans-serif" font-size="8.5" font-weight="600">Q4</text>
+    </g>
+
+    <!-- Decorative Sparks + Interactive Skritch Yellow Cursor Hovering CTA -->
+    <g transform="translate(148, 160)">
+      <path d="M 16 -4 L 22 -12 M 24 4 L 33 1 M 21 15 L 29 19" fill="none" stroke="#E5A92E" stroke-width="2.4" stroke-linecap="round" />
+      <path
+        d="M 0 0 L 0 28 L 7.5 21.8 L 13 33.5 L 18.2 31 L 12.8 19.5 L 22.5 18.8 Z"
+        fill="#FFE599"
+        stroke="#1B1B1F"
+        stroke-width="2.2"
+        stroke-linejoin="round"
+      />
+    </g>
+  </g>
+</svg>

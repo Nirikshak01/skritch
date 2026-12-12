@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Excalifont';
+  src: url('https://excalidraw.nyc3.cdn.digitaloceanspaces.com/fonts/Excalifont-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-hand: 'Excalifont', 'Shantell Sans', 'Patrick Hand', cursive;
+  --font-normal: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-code: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --skritch-yellow: #FFE599;
+  --skritch-yellow-hover: #F7D774;
+  --skritch-tint: #FFF4D2;
+  --skritch-gold: #E5A92E;
+  --skritch-ink: #1B1B1F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-normal);
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+.font-mono-code {
+  font-family: var(--font-code);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for code drawer & modals */
+.sketch-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.sketch-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sketch-scroll::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 140, 0.28);
+  border-radius: 9999px;
+}
+
+.sketch-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 140, 0.45);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Skritch range input for inspector */
+input[type='range'].excali-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type='range'].excali-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #FFE599;
+  cursor: pointer;
+  border: 2px solid #1B1B1F;
+  box-shadow: 0 1px 3px rgba(27, 27, 31, 0.22);
+}
+
+input[type='range'].excali-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #FFE599;
+  cursor: pointer;
+  border: 2px solid #1B1B1F;
+  box-shadow: 0 1px 3px rgba(27, 27, 31, 0.22);
+}
