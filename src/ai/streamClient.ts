@@ -22,9 +22,9 @@ export const PROVIDER_PRESETS: ProviderPreset[] = [
   {
     id: 'openui-gateway',
     name: 'OpenUI Gateway',
-    baseUrl: 'https://api.openui.dev/v1',
-    defaultModel: 'gemini-2.5-flash',
-    hint: 'Configurable OpenAI-compatible gateway URL',
+    baseUrl: 'https://api.thesys.dev/v1',
+    defaultModel: 'google/gemini-3.6-flash-free',
+    hint: 'Thesys OpenUI Gateway (sk-th-... key; use {author}/{model-slug})',
   },
   {
     id: 'google-ai-studio',
@@ -73,11 +73,20 @@ export function loadApiSettings(): ApiSettings {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return { ...DEFAULT_API_SETTINGS };
     const parsed = JSON.parse(raw) as Partial<ApiSettings>;
+    const migratedBaseUrl =
+      parsed.baseUrl?.trim().replace(/\/+$/, '') === 'https://api.openui.dev/v1'
+        ? 'https://api.thesys.dev/v1'
+        : parsed.baseUrl ?? DEFAULT_API_SETTINGS.baseUrl;
+    const providerId = parsed.providerId ?? DEFAULT_API_SETTINGS.providerId;
+    const migratedModel =
+      providerId === 'openui-gateway' && parsed.model === 'gemini-2.5-flash'
+        ? 'google/gemini-3.6-flash-free'
+        : parsed.model ?? DEFAULT_API_SETTINGS.model;
     return {
-      providerId: parsed.providerId ?? DEFAULT_API_SETTINGS.providerId,
-      baseUrl: parsed.baseUrl ?? DEFAULT_API_SETTINGS.baseUrl,
+      providerId,
+      baseUrl: migratedBaseUrl,
       apiKey: parsed.apiKey ?? '',
-      model: parsed.model ?? DEFAULT_API_SETTINGS.model,
+      model: migratedModel,
       temperature:
         typeof parsed.temperature === 'number'
           ? Math.max(0, Math.min(1.2, parsed.temperature))
@@ -137,10 +146,13 @@ async function extractErrorDetail(res: Response): Promise<string> {
   try {
     const errJson = await res.json();
     const first = Array.isArray(errJson) ? errJson[0] : errJson;
-    const msg =
+    const rawMsg =
       first?.error?.message ??
       first?.message ??
       (typeof first?.error === 'string' ? first.error : null);
+    const msg = Array.isArray(rawMsg)
+      ? rawMsg.filter((item): item is string => typeof item === 'string').join('; ')
+      : rawMsg;
     if (msg) {
       detail = `${res.status}: ${msg}`;
     } else {
@@ -176,6 +188,13 @@ export async function fetchAvailableModels(settings: ApiSettings): Promise<Fetch
 
   const modelsUrl = normalizeModelsUrl(baseUrl, settings.providerId);
   const isOllama = isOllamaEndpoint(baseUrl, settings.providerId);
+  const isThesysGateway = baseUrl.toLowerCase().includes('api.thesys.dev');
+  const THESYS_RECOMMENDED_MODELS = [
+    'google/gemini-3.6-flash-free',
+    'google/gemini-3.5-flash-free',
+    'google/gemini-4-neon-free',
+    'google/gemini-3.1-pro-free',
+  ];
 
   const extractModelIds = (payload: unknown): string[] => {
     if (!payload || typeof payload !== 'object') return [];
@@ -214,6 +233,10 @@ export async function fetchAvailableModels(settings: ApiSettings): Promise<Fetch
     if (res.ok) {
       const json = await res.json();
       const models = extractModelIds(json);
+      if (isThesysGateway) {
+        const merged = Array.from(new Set([...THESYS_RECOMMENDED_MODELS, ...models]));
+        return { ok: true, models: merged, message: `Fetched ${merged.length} models` };
+      }
       if (models.length > 0) {
         return { ok: true, models, message: `Fetched ${models.length} models` };
       }

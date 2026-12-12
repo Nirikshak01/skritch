@@ -128,7 +128,7 @@ Click the **API** button in the bottom-right bar (or **BYOK API Settings** insid
 
 | Provider Preset | Base URL | Default Model | Notes |
 | :--- | :--- | :--- | :--- |
-| **OpenUI Gateway** | `https://api.openui.dev/v1` | `gemini-2.5-flash` | Configurable OpenAI-compatible gateway URL |
+| **OpenUI Gateway** | `https://api.thesys.dev/v1` | `google/gemini-3.6-flash-free` | Thesys OpenUI Gateway (`sk-th-...` key; `{author}/{model-slug}`) |
 | **Google AI Studio (OpenAI Compat)** | `https://generativelanguage.googleapis.com/v1beta/openai` | `gemini-2.5-flash` | Use your Gemini API key from `aistudio.google.com` |
 | **OpenRouter** | `https://openrouter.ai/api/v1` | `google/gemini-2.5-flash` | Multi-model routing via `openrouter.ai` |
 | **OpenAI** | `https://api.openai.com/v1` | `gpt-4o-mini` | Direct OpenAI Chat Completions endpoint |
