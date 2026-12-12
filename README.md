@@ -18,6 +18,16 @@
 
 ---
 
+## Demo Screenshots
+
+| Interactive Showcase Canvas | AI-Generated Cloud Cost Calculator |
+| :---: | :---: |
+| <img src="./public/demo1.png" alt="Skritch Interactive Showcase Canvas" width="100%" /><br/><sub>Pre-loaded <strong>Pomodoro</strong> &amp; <strong>Budget</strong> OpenUI frames with live sliders, toggles, and checklists</sub> | <img src="./public/demo2.png" alt="AI GPU Cloud Cost Calculator" width="100%" /><br/><sub>Streamed via BYOK AI with interactive steppers, selects, sliders, and RoughJS <code>BarChart</code></sub> |
+| **Warm Sketchbook Launch Tracker** | **Edge AI Pipeline + Live Code Drawer** |
+| <img src="./public/demo3.png" alt="Product Launch Tracker on Warm Sketchbook Theme" width="100%" /><br/><sub><code>StatRing</code>, progress bars, and checklists styled with the <strong>Warm Sketchbook</strong> theme</sub> | <img src="./public/demo4.png" alt="Edge AI Vision Pipeline with Mermaid Diagram and Code Drawer" width="100%" /><br/><sub>Embedded RoughJS <code>Diagram</code>, multi-select controls, and live-synced OpenUI Lang code drawer</sub> |
+
+---
+
 ## Why Non-DOM Canvas + OpenUI Lang?
 
 - **Zero DOM Overhead:** Every `Button`, `Slider`, `Toggle`, `Checkbox`, `Tabs`, `Input`, `Select`, `Stepper`, `BarChart`, `Sparkline`, `Table`, and `StatRing` is rendered directly onto `<canvas>` through a custom 2D layout engine and inverse-camera-matrix hit-testing.
